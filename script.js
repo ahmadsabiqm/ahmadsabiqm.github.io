@@ -1,274 +1,397 @@
-// 1. KAMUS TEKS HALAMAN UTAMA (ID & EN)
+// 1. KAMUS TEKS ANTARMUKA (ID & EN)
 const translations = {
   id: {
-    nav_about: "Tentang",
-    nav_cases: "Studi Kasus",
-    nav_writing: "Tulisan",
-    nav_contact: "Kontak",
-    hero_badge: "Supply Chain Management & Sustainable Agribusiness",
-    hero_title: "Membangun Rantai Pasok Pertanian yang Inklusif, Efisien, dan Berkelanjutan.",
-    hero_desc: "Peneliti dan praktisi rantai nilai agribisnis dengan fokus pada model bisnis inklusif, korporatisasi petani, ekonomi sirkular, dan optimalisasi distribusi pangan B2B.",
-    hero_btn_cases: "Lihat Studi Kasus",
-    hero_btn_linkedin: "Profil LinkedIn ↗",
-    about_label: "Tentang Saya",
-    about_title: "Menjembatani Riset Rantai Nilai dan Praktik Agribisnis di Lapangan.",
-    about_bio: "Saya mendalami bagaimana rantai pasok pangan dan pertanian dapat dirancang lebih adil, tangguh, dan minim susut. Melalui kombinasi riset empiris, analisis kelembagaan petani, dan perancangan distribusi B2B, website ini menjadi ruang untuk mendokumentasikan studi kasus sekaligus berbagi catatan pemikiran seputar dinamika rantai pasok dan agribisnis berkelanjutan.",
-    pillar1_title: "Supply Chain & B2B Distribution",
-    pillar1_desc: "Analisis efisiensi logistik hulu-hilir, agregasi pasokan komoditas pangan, serta pengurangan susut pascapanen (food loss) melalui integrasi pasar B2B.",
-    pillar2_title: "Inclusive Business & Farmer Corporatization",
-    pillar2_desc: "Penguatan kelembagaan koperasi dan korporatisasi petani untuk meningkatkan daya tawar, standar kualitas, dan kepastian serapan pasar modern.",
-    pillar3_title: "Sustainable & Circular Agribusiness",
-    pillar3_desc: "Penerapan prinsip ekonomi sirkular, pertanian regeneratif, dan tata kelola rantai nilai yang selaras dengan keberlanjutan lingkungan.",
-    cases_label: "Portofolio & Riset",
-    cases_title: "Studi Kasus Terpilih",
-    case1_tag: "Riset Tesis & Value Chain",
-    case1_title: "Model Bisnis Inklusif & Korporatisasi Petani: Koperasi Citra Kinaraya & PT TMT",
-    case1_summary: "Analisis struktur kelembagaan hibrida antara koperasi dan perseroan terbatas dalam mengintegrasikan petani padi ke rantai pasok PT Food Station Tjipinang Jaya.",
-    case2_tag: "B2B Supply Chain Design",
-    case2_title: "Model Agregasi & Distribusi Surplus Hortikultura Koridor Magelang–Jawa Tengah",
-    case2_summary: "Perancangan skema penyerapan surplus komoditas cabai, tomat, dan kentang dari tingkat pengepul ke pasar B2B regional guna menekan susut panen dan fluktuasi harga.",
-    read_case: "Baca Ringkasan →",
-    writing_label: "Pemikiran & Esai",
-    writing_title: "Tulisan Terbaru",
-    filter_all: "Semua",
-    footer_title: "Mari Terhubung & Berdiskusi",
-    footer_desc: "Terbuka untuk diskusi seputar Supply Chain Management, riset rantai nilai pertanian, kolaborasi proyek, maupun pertukaran gagasan.",
-    footer_note: "Dibangun secara mandiri dengan HTML, CSS & JavaScript."
+    nav_home: "Beranda",
+    nav_business: "Bisnis",
+    nav_sustainability: "Sustainability",
+    nav_supply_chain: "Supply Chain",
+    nav_others: "Lain-lain",
+    nav_profile: "Profil",
+    home_badge: "Ruang Tulisan & Gagasan",
+    home_title: "Catatan Pemikiran Seputar Bisnis, Sustainability, dan Supply Chain.",
+    home_desc: "Selamat datang di arsip tulisan pribadi Ahmad Sabiq Mubarok—tempat mendokumentasikan analisis model bisnis, tata kelola rantai pasok, ekonomi berkelanjutan, serta refleksi lintas disiplin.",
+    topic_business_desc: "Strategi pengembangan usaha, model bisnis inklusif, kelembagaan, dan penciptaan nilai komersial.",
+    topic_sust_desc: "Ekonomi sirkular, agribisnis berkelanjutan, transisi hijau, dan tata kelola dampak lingkungan.",
+    topic_sc_desc: "Efisiensi rantai nilai hulu-hilir, distribusi B2B, logistik pangan, dan pengurangan susut pascapanen.",
+    topic_others_desc: "Esai bebas, ulasan buku, catatan kebijakan publik, dan refleksi pengembangan diri.",
+    explore_topic: "Buka Kategori →",
+    latest_writing: "Tulisan Terbaru",
+    category_label: "Kategori Tulisan",
+    read_article: "Baca Selengkapnya →",
+    back_btn: "← Kembali",
+    author_role_short: "Penulis & Analis Rantai Nilai",
+    profile_headline: "Business Development, Supply Chain Management & Sustainable Agribusiness",
+    profile_bio_1: "Lulusan Magister (S2) Manajemen dan Bisnis dengan ketertarikan mendalam pada perancangan model bisnis inklusif, tata kelola rantai pasok pangan, ekonomi sirkular, dan strategi pengembangan usaha.",
+    profile_bio_2: "Melalui riset lapangan pada kelembagaan koperasi petani, korporatisasi agribisnis, serta pemetaan distribusi komoditas B2B, saya percaya bahwa efisiensi komersial dan keberlanjutan lingkungan dapat berjalan beriringan apabila dirancang dengan struktur rantai nilai yang tepat.",
+    profile_focus_title: "Fokus Kajian & Tulisan",
+    focus_1: "Bisnis: Pengembangan bisnis (Business Development), strategi kemitraan B2B, dan model bisnis inklusif.",
+    focus_2: "Sustainability: Ekonomi sirkular, adopsi praktik ramah lingkungan, dan tata kelola agribisnis berkelanjutan.",
+    focus_3: "Supply Chain: Optimalisasi rantai pasok hulu-hilir, kelembagaan petani, dan pengurangan food loss.",
+    btn_linkedin: "Terhubung di LinkedIn ↗",
+    btn_email: "Kirim Email",
+    footer_tagline: "Catatan Pemikiran Seputar Bisnis, Sustainability, Supply Chain & Gagasan Lainnya."
   },
   en: {
-    nav_about: "About",
-    nav_cases: "Case Studies",
-    nav_writing: "Writing",
-    nav_contact: "Contact",
-    hero_badge: "Supply Chain Management & Sustainable Agribusiness",
-    hero_title: "Building Inclusive, Efficient, and Sustainable Agricultural Supply Chains.",
-    hero_desc: "Agribusiness value chain researcher and practitioner focusing on inclusive business models, farmer corporatization, circular economy, and B2B food distribution optimization.",
-    hero_btn_cases: "View Case Studies",
-    hero_btn_linkedin: "LinkedIn Profile ↗",
-    about_label: "About Me",
-    about_title: "Bridging Value Chain Research and On-the-Ground Agribusiness Practice.",
-    about_bio: "I explore how food and agricultural supply chains can be designed to be fairer, more resilient, and lower in post-harvest loss. Combining empirical research, farmer institutional analysis, and B2B distribution design, this website serves as a hub to document case studies and share essays on supply chain dynamics and sustainable agribusiness.",
-    pillar1_title: "Supply Chain & B2B Distribution",
-    pillar1_desc: "End-to-end logistics efficiency analysis, food commodity supply aggregation, and post-harvest food loss reduction through B2B market integration.",
-    pillar2_title: "Inclusive Business & Farmer Corporatization",
-    pillar2_desc: "Strengthening cooperative institutions and farmer corporatization to improve bargaining power, quality standards, and modern market off-take certainty.",
-    pillar3_title: "Sustainable & Circular Agribusiness",
-    pillar3_desc: "Applying circular economy principles, regenerative agriculture, and value chain governance aligned with environmental sustainability.",
-    cases_label: "Portfolio & Research",
-    cases_title: "Selected Case Studies",
-    case1_tag: "Thesis Research & Value Chain",
-    case1_title: "Inclusive Business Model & Farmer Corporatization: Koperasi Citra Kinaraya & PT TMT",
-    case1_summary: "Analyzing the hybrid institutional governance between a farmer cooperative and a corporate entity integrating smallholder rice farmers into PT Food Station Tjipinang Jaya's supply chain.",
-    case2_tag: "B2B Supply Chain Design",
-    case2_title: "Horticultural Surplus Aggregation & B2B Distribution Model: Magelang–Central Java Corridor",
-    case2_summary: "Designing a B2B off-take aggregation model to absorb surplus chili, tomatoes, and potatoes from local collectors into regional markets, reducing post-harvest loss.",
-    read_case: "Read Summary →",
-    writing_label: "Thoughts & Essays",
-    writing_title: "Recent Writing",
-    filter_all: "All",
-    footer_title: "Let's Connect & Discuss",
-    footer_desc: "Open to discussions on Supply Chain Management, agricultural value chain research, project collaborations, and exchanging ideas.",
-    footer_note: "Independently built with HTML, CSS & JavaScript."
+    nav_home: "Home",
+    nav_business: "Business",
+    nav_sustainability: "Sustainability",
+    nav_supply_chain: "Supply Chain",
+    nav_others: "Others",
+    nav_profile: "Profile",
+    home_badge: "Essays & Ideas",
+    home_title: "Notes & Essays on Business, Sustainability, and Supply Chain.",
+    home_desc: "Welcome to Ahmad Sabiq Mubarok's personal writing archive—documenting business model analysis, supply chain governance, sustainable economics, and cross-disciplinary reflections.",
+    topic_business_desc: "Business development strategies, inclusive business models, institutional design, and commercial value creation.",
+    topic_sust_desc: "Circular economy, sustainable agribusiness, green transition, and environmental impact governance.",
+    topic_sc_desc: "End-to-end value chain efficiency, B2B distribution, food logistics, and post-harvest loss reduction.",
+    topic_others_desc: "General essays, book reviews, public policy notes, and personal growth reflections.",
+    explore_topic: "Open Category →",
+    latest_writing: "Latest Writing",
+    category_label: "Writing Category",
+    read_article: "Read Full Essay →",
+    back_btn: "← Back",
+    author_role_short: "Writer & Value Chain Analyst",
+    profile_headline: "Business Development, Supply Chain Management & Sustainable Agribusiness",
+    profile_bio_1: "Master's graduate in Management and Business with a strong focus on inclusive business model design, food supply chain governance, circular economy, and business development strategy.",
+    profile_bio_2: "Drawing from field research on farmer cooperatives, agribusiness corporatization, and B2B commodity distribution, I believe commercial efficiency and environmental sustainability reinforce each other when supported by sound value chain structures.",
+    profile_focus_title: "Writing & Research Focus",
+    focus_1: "Business: Business development, B2B partnership strategy, and inclusive business models.",
+    focus_2: "Sustainability: Circular economy, green practice adoption, and sustainable agribusiness governance.",
+    focus_3: "Supply Chain: Upstream-downstream logistics optimization, farmer institutions, and food loss reduction.",
+    btn_linkedin: "Connect on LinkedIn ↗",
+    btn_email: "Send Email",
+    footer_tagline: "Essays & Reflections on Business, Sustainability, Supply Chain & Beyond."
   }
 };
 
-// 2. DATA ARTIKEL & DETAIL STUDI KASUS (MUDAH DITAMBAH KAPAN SAJA)
-const contentDatabase = {
-  case1: {
-    type: "case",
-    category: "agribusiness",
+// 2. DESKRIPSI HALAMAN PER SUB-TEMA
+const categoryMeta = {
+  bisnis: {
     id: {
-      badge: "Studi Kasus Riset",
-      title: "Model Bisnis Inklusif & Korporatisasi Petani: Koperasi Citra Kinaraya & PT TMT",
-      meta: "Agribusiness Value Chain • Link Methodology",
-      paragraphs: [
-        "Petani kecil sering kali menghadapi hambatan struktural ketika berhadapan dengan pasar modern maupun pembeli institusional berskala besar: volume pasokan yang terfragmentasi, standar kualitas yang belum seragam, serta keterbatasan akses pembiayaan modal kerja.",
-        "Melalui pendekatan studi kasus pada Koperasi Citra Kinaraya dan PT TMT dalam kemitraan pasokan beras bersama PT Food Station Tjipinang Jaya, riset ini membedah bagaimana struktur kelembagaan hibrida (kombinasi entitas koperasi berbasis anggota dan perseroan terbatas yang lincah secara komersial) mampu menjembatani kesenjangan tersebut.",
-        "Temuan utama menunjukkan bahwa keberhasilan model bisnis inklusif tidak hanya bergantung pada kontrak harga, melainkan pada kejelasan pembagian risiko, pendampingan teknis budidaya, serta transparansi tata kelola rantai pasok dari tingkat sawah hingga penggilingan."
-      ]
+      title: "Bisnis",
+      desc: "Kumpulan tulisan mengenai pengembangan bisnis (business development), model bisnis inklusif, kelembagaan usaha, dan strategi penciptaan nilai."
     },
     en: {
-      badge: "Research Case Study",
-      title: "Inclusive Business Model & Farmer Corporatization: Koperasi Citra Kinaraya & PT TMT",
-      meta: "Agribusiness Value Chain • Link Methodology",
-      paragraphs: [
-        "Smallholder farmers frequently encounter structural barriers when engaging with modern retail and large institutional buyers: fragmented supply volumes, inconsistent quality standards, and constrained working capital access.",
-        "Examining Koperasi Citra Kinaraya and PT TMT within their rice supply partnership with PT Food Station Tjipinang Jaya, this study analyzes how a hybrid institutional structure—combining member-based cooperative governance with commercial corporate agility—bridges these gaps.",
-        "Key findings demonstrate that sustainable inclusive business models rely not merely on price contracts, but on clear risk-sharing mechanisms, agronomic technical assistance, and transparent value chain governance from farm gate to milling."
-      ]
+      title: "Business",
+      desc: "Essays on business development, inclusive business models, institutional design, and value creation strategies."
     }
   },
-  case2: {
-    type: "case",
-    category: "supply-chain",
+  sustainability: {
     id: {
-      badge: "Desain Rantai Pasok B2B",
-      title: "Model Agregasi & Distribusi Surplus Hortikultura Koridor Magelang–Jawa Tengah",
-      meta: "B2B Logistics • Food Loss Reduction",
-      paragraphs: [
-        "Di sentra produksi hortikultura seperti Magelang, pengepul lokal kerap menghadapi surplus pasokan musiman untuk komoditas mudah rusak seperti cabai, tomat, dan kentang ketika serapan pasar tradisional melambat.",
-        "Proyek perancangan ini memetakan alur agregasi mikro (micro-hub) untuk menyortir surplus berkualitas layak pasar dan menyalurkannya langsung ke pembeli B2B (horeka, katering industri, dan pedagang grosir regional) di koridor Semarang dan Demak.",
-        "Dengan mencocokkan siklus permintaan B2B yang lebih terprediksi terhadap fluktuasi panen di hulu, model ini dirancang untuk menekan tingkat susut pascapanen sekaligus menjaga stabilitas arus kas pengepul dan petani mitra."
-      ]
+      title: "Sustainability",
+      desc: "Catatan seputar ekonomi sirkular, praktik pertanian berkelanjutan, efisiensi sumber daya, dan dampak lingkungan dalam rantai nilai."
     },
     en: {
-      badge: "B2B Supply Chain Design",
-      title: "Horticultural Surplus Aggregation & B2B Distribution Model: Magelang–Central Java Corridor",
-      meta: "B2B Logistics • Food Loss Reduction",
-      paragraphs: [
-        "In horticultural production hubs like Magelang, local collectors frequently experience seasonal supply surpluses of perishable crops—such as chili, tomatoes, and potatoes—whenever traditional wholesale absorption slows down.",
-        "This supply chain design maps a micro-hub aggregation workflow to grade market-ready surplus produce and channel it directly to regional B2B buyers (HoReCa, industrial catering, and regional wholesalers) across the Semarang and Demak corridor.",
-        "By matching predictable B2B demand cycles with upstream harvest fluctuations, the model aims to minimize post-harvest food loss while stabilizing cash flows for collectors and partner farmers."
-      ]
+      title: "Sustainability",
+      desc: "Notes on circular economy, sustainable agricultural practices, resource efficiency, and environmental impact across value chains."
     }
   },
-  art1: {
-    type: "article",
-    category: "agribusiness",
+  "supply-chain": {
     id: {
-      badge: "Agribusiness",
-      title: "Mengapa Korporatisasi Petani Membutuhkan Tata Kelola Rantai Pasok yang Terukur",
+      title: "Supply Chain",
+      desc: "Analisis distribusi komoditas B2B, manajemen logistik pangan, tata kelola rantai pasok, serta strategi menekan susut pascapanen."
+    },
+    en: {
+      title: "Supply Chain",
+      desc: "Analysis of B2B commodity distribution, food logistics management, supply chain governance, and post-harvest loss reduction."
+    }
+  },
+  "lain-lain": {
+    id: {
+      title: "Lain-lain",
+      desc: "Ruang esai bebas untuk refleksi kebijakan ekonomi, ulasan bacaan, catatan karier, dan topik lintas bidang lainnya."
+    },
+    en: {
+      title: "Others",
+      desc: "An open essay space for economic policy reflections, book notes, career thoughts, and other cross-disciplinary topics."
+    }
+  }
+};
+
+// 3. DATABASE TULISAN (TAMBAHKAN ARTIKEL BARU DI SINI)
+// Kategori yang valid: "bisnis" | "sustainability" | "supply-chain" | "lain-lain"
+const articlesDatabase = [
+  {
+    id: "model-bisnis-inklusif-koperasi",
+    category: "bisnis",
+    idContent: {
+      badge: "Bisnis",
+      title: "Model Bisnis Inklusif & Korporatisasi Petani: Pembelajaran dari Koperasi Citra Kinaraya & PT TMT",
       meta: "November 2026 • 4 menit baca",
       paragraphs: [
-        "Istilah korporatisasi petani sering kali dipersempit sekadar menjadi pembentukan badan hukum baru di tingkat desa. Padahal, tanpa pembenahan tata kelola rantai pasok di dalamnya, perubahan bentuk badan usaha tidak otomatis meningkatkan daya tawar petani.",
-        "Dari pengamatan di lapangan, kunci utama kelembagaan petani terletak pada tiga fungsi operasional: konsolidasi jadwal tanam-panen, standardisasi sortasi kualitas di titik kumpul, dan disiplin pencatatan arus kas.",
-        "Ketika ketiga fondasi operasional ini berjalan konsisten, barulah kemitraan dengan offtaker besar maupun lembaga pembiayaan dapat tumbuh secara berkelanjutan dan saling menguntungkan."
+        "Petani kecil sering kali menghadapi hambatan struktural ketika berhadapan dengan pasar modern maupun pembeli institusional berskala besar: volume pasokan yang terfragmentasi, standar kualitas yang belum seragam, serta keterbatasan akses pembiayaan modal kerja.",
+        "Melalui pengamatan pada Koperasi Citra Kinaraya dan PT TMT dalam kemitraan pasokan beras bersama PT Food Station Tjipinang Jaya, struktur kelembagaan hibrida—kombinasi entitas koperasi berbasis anggota dan perseroan terbatas yang lincah secara komersial—terbukti mampu menjembatani kesenjangan tersebut.",
+        "Keberhasilan model bisnis inklusif tidak hanya bergantung pada kontrak harga, melainkan pada kejelasan pembagian risiko, pendampingan teknis budidaya, serta transparansi tata kelola dari tingkat sawah hingga penggilingan."
       ]
     },
-    en: {
-      badge: "Agribusiness",
-      title: "Why Farmer Corporatization Requires Measurable Supply Chain Governance",
+    enContent: {
+      badge: "Business",
+      title: "Inclusive Business Models & Farmer Corporatization: Lessons from Koperasi Citra Kinaraya & PT TMT",
       meta: "November 2026 • 4 min read",
       paragraphs: [
-        "Farmer corporatization is often narrowly interpreted as merely establishing a new legal entity at the village level. Yet without upgrading internal supply chain governance, changing a legal label rarely improves farmers' bargaining power.",
-        "Field observations show that effective farmer institutions rest on three operational pillars: synchronized planting-harvesting schedules, standardized quality grading at collection points, and disciplined cash-flow tracking.",
-        "Once these operational foundations work consistently, partnerships with institutional off-takers and financial institutions can scale sustainably."
+        "Smallholder farmers frequently encounter structural barriers when engaging with modern retail and large institutional buyers: fragmented supply volumes, inconsistent quality standards, and constrained working capital access.",
+        "Examining Koperasi Citra Kinaraya and PT TMT within their rice supply partnership with PT Food Station Tjipinang Jaya, a hybrid institutional structure—combining member-based cooperative governance with commercial corporate agility—effectively bridges these gaps.",
+        "Sustainable inclusive business models rely not merely on price contracts, but on clear risk-sharing mechanisms, agronomic technical assistance, and transparent governance from farm gate to milling."
       ]
     }
   },
-  art2: {
-    type: "article",
+  {
+    id: "ekonomi-sirkular-pertanian",
+    category: "sustainability",
+    idContent: {
+      badge: "Sustainability",
+      title: "Mendorong Ekonomi Sirkular di Tingkat Usaha Tani Melalui Adopsi Pupuk Organik",
+      meta: "Desember 2026 • 4 menit baca",
+      paragraphs: [
+        "Ketergantungan tinggi pada input kimia sintetis tidak hanya menekan margin keuntungan petani saat harga pupuk berfluktuasi, tetapi juga menurunkan kesuburan tanah dalam jangka panjang.",
+        "Penerapan ekonomi sirkular di sektor pertanian—dengan mengolah kembali limbah biomassa dan residu panen menjadi pupuk organik lokal—menawarkan jalan keluar ganda: menekan biaya produksi sekaligus memulihkan ekosistem lahan.",
+        "Tantangan utamanya terletak pada rantai pasok input organik yang terstandar dan edukasi berbasis bukti di lapangan agar petani melihat manfaat finansial yang nyata sejak musim tanam pertama."
+      ]
+    },
+    enContent: {
+      badge: "Sustainability",
+      title: "Advancing Circular Economy at the Farm Level Through Organic Fertilizer Adoption",
+      meta: "December 2026 • 4 min read",
+      paragraphs: [
+        "Heavy reliance on synthetic chemical inputs not only squeezes farmer margins during price fluctuations, but also degrades long-term soil fertility.",
+        "Applying circular economy principles in agriculture—converting biomass waste and crop residues into locally produced organic fertilizers—offers a dual solution: lowering input costs while restoring soil health.",
+        "The key challenge lies in building standardized local organic input supply chains and evidence-based field demonstrations so farmers experience tangible financial returns early on."
+      ]
+    }
+  },
+  {
+    id: "memangkas-food-loss-b2b",
     category: "supply-chain",
-    id: {
+    idContent: {
       badge: "Supply Chain",
       title: "Memangkas Food Loss di Tingkat Hulu Melalui Integrasi Permintaan B2B",
       meta: "November 2026 • 3 menit baca",
       paragraphs: [
         "Sebagian besar susut pangan (food loss) pada komoditas hortikultura terjadi bukan karena produknya buruk, melainkan akibat ketidaksesuaian informasi antara ketersediaan panen di hulu dan kebutuhan riil di hilir.",
-        "Pengepul sering kali memanen atau menampung komoditas tanpa visibilitas permintaan dua hingga tiga hari ke depan. Akibatnya, ketika pasar induk mengalami kelebihan pasokan, komoditas tertahan dan mengalami penurunan mutu drastis.",
-        "Membangun saluran distribusi B2B berbasis pra-pemesanan (pre-order) sederhana di tingkat regional menjadi langkah praktis untuk mengubah rantai pasok dari yang semula bersifat dorong-pasokan (supply-push) menjadi tarik-permintaan (demand-pull)."
+        "Pengepul lokal sering kali menampung komoditas seperti cabai, tomat, dan kentang tanpa visibilitas permintaan dua hingga tiga hari ke depan. Ketika pasar induk mengalami kelebihan pasokan, komoditas tertahan dan mengalami penurunan mutu drastis.",
+        "Membangun saluran distribusi B2B berbasis pra-pemesanan (pre-order) di tingkat regional menjadi langkah praktis untuk mengubah rantai pasok dari yang semula bersifat dorong-pasokan (supply-push) menjadi tarik-permintaan (demand-pull)."
       ]
     },
-    en: {
+    enContent: {
       badge: "Supply Chain",
       title: "Reducing Upstream Food Loss Through B2B Demand Integration",
       meta: "November 2026 • 3 min read",
       paragraphs: [
         "A significant share of horticultural food loss occurs not because produce is defective, but due to information asymmetry between upstream harvest availability and downstream buyer demand.",
-        "Collectors often aggregate produce without visibility into demand two to three days ahead. When wholesale markets saturate, perishable crops sit idle and rapidly lose quality.",
-        "Establishing simple pre-order B2B distribution channels at the regional level offers a practical shift from a reactive supply-push chain to a coordinated demand-pull model."
+        "Local collectors often aggregate perishable crops like chili, tomatoes, and potatoes without visibility into demand two to three days ahead. When wholesale markets saturate, produce sits idle and rapidly loses quality.",
+        "Establishing pre-order B2B distribution channels at the regional level shifts the supply chain from a reactive supply-push model to a coordinated demand-pull system."
+      ]
+    }
+  },
+  {
+    id: "catatan-lintas-disiplin-manajemen",
+    category: "lain-lain",
+    idContent: {
+      badge: "Lain-lain",
+      title: "Mengapa Pemahaman Lintas Disiplin Menjadi Keunggulan Strategis di Era Kompleksitas",
+      meta: "Desember 2026 • 3 menit baca",
+      paragraphs: [
+        "Persoalan nyata di dunia usaha dan kebijakan publik jarang sekali hadir dalam kotak-kotak disiplin ilmu yang terpisah rapi. Sebuah keputusan rantai pasok selalu bersinggungan dengan perilaku manusia, insentif ekonomi, regulasi, hingga batasan ekologi.",
+        "Membiasakan diri menulis dan menghubungkan sudut pandang manajemen bisnis dengan ilmu terapan melatih ketajaman berpikir sistemik—melihat akar masalah, bukan sekadar gejala di permukaan.",
+        "Ruang catatan ini hadir sebagai wadah untuk menguji gagasan-gagasan baru, merangkum bacaan penting, dan menjaga ketajaman analisis di luar batas satu bidang tunggal."
+      ]
+    },
+    enContent: {
+      badge: "Others",
+      title: "Why Cross-Disciplinary Thinking Is a Strategic Advantage in an Era of Complexity",
+      meta: "December 2026 • 3 min read",
+      paragraphs: [
+        "Real-world challenges in business and public policy rarely arrive in neatly separated academic boxes. A single supply chain decision intersects with human behavior, economic incentives, regulation, and ecological limits.",
+        "Cultivating the habit of writing and connecting business management perspectives with applied sciences sharpens systemic thinking—addressing root causes rather than surface symptoms.",
+        "This notes section serves as a space to test emerging ideas, synthesize key readings, and maintain analytical rigor beyond the boundaries of a single discipline."
       ]
     }
   }
-};
+];
 
 let currentLang = localStorage.getItem("preferredLang") || "id";
-let currentFilter = "all";
-let activeModalId = null;
+let currentPage = "beranda";
+let previousPageBeforeArticle = "beranda";
+let activeArticleId = null;
 
-// 3. FUNGSI MERENDER DAFTAR TULISAN
-function renderArticles() {
-  const listContainer = document.getElementById("article-list");
-  if (!listContainer) return;
+// 4. SISTEM PERPINDAHAN HALAMAN PENUH (TANPA SCROLL)
+function navigateTo(pageKey) {
+  currentPage = pageKey;
 
-  listContainer.innerHTML = "";
+  // Tutup menu mobile jika sedang terbuka
+  const navLinks = document.getElementById("nav-links");
+  if (navLinks) navLinks.classList.remove("open");
 
-  Object.keys(contentDatabase).forEach((key) => {
-    const item = contentDatabase[key];
-    if (item.type !== "article") return;
-    if (currentFilter !== "all" && item.category !== currentFilter) return;
+  // Sembunyikan semua halaman
+  document.querySelectorAll(".page-view").forEach((section) => {
+    section.classList.remove("active");
+  });
 
-    const localized = item[currentLang];
-    const articleEl = document.createElement("article");
-    articleEl.className = "article-item";
-    articleEl.onclick = () => openReader(key);
+  // Update status aktif pada menu navigasi atas
+  document.querySelectorAll(".nav-item").forEach((link) => {
+    link.classList.toggle("active", link.getAttribute("data-page") === pageKey);
+  });
 
-    articleEl.innerHTML = `
-      <div>
-        <div class="article-item-tag">${localized.badge}</div>
-        <h3>${localized.title}</h3>
-        <p>${localized.paragraphs[0].substring(0, 140)}...</p>
-      </div>
-      <span class="article-date">${localized.meta}</span>
-    `;
+  // Tampilkan halaman yang dipilih
+  if (pageKey === "beranda") {
+    document.getElementById("page-beranda").classList.add("active");
+    renderHomeArticles();
+  } else if (["bisnis", "sustainability", "supply-chain", "lain-lain"].includes(pageKey)) {
+    document.getElementById("page-kategori").classList.add("active");
+    renderCategoryPage(pageKey);
+  } else if (pageKey === "profil") {
+    document.getElementById("page-profil").classList.add("active");
+  }
 
-    listContainer.appendChild(articleEl);
+  // Perbarui hash URL dan gulir layar ke paling atas
+  if (window.location.hash !== `#${pageKey}`) {
+    history.pushState(null, "", `#${pageKey}`);
+  }
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+// 5. MERENDER DAFTAR ARTIKEL DI BERANDA
+function renderHomeArticles() {
+  const container = document.getElementById("home-article-list");
+  const counterEl = document.getElementById("home-article-count");
+  if (!container) return;
+
+  container.innerHTML = "";
+  const total = articlesDatabase.length;
+  if (counterEl) {
+    counterEl.textContent = currentLang === "id" ? `${total} Tulisan` : `${total} Essays`;
+  }
+
+  articlesDatabase.forEach((article) => {
+    container.appendChild(createArticleCard(article));
   });
 }
 
-// 4. FUNGSI FILTER KATEGORI TULISAN
-function filterArticles(category, btnElement) {
-  currentFilter = category;
-  document.querySelectorAll(".filter-btn").forEach((btn) => btn.classList.remove("active"));
-  btnElement.classList.add("active");
-  renderArticles();
-}
+// 6. MERENDER HALAMAN KATEGORI SPESIFIK
+function renderCategoryPage(categoryKey) {
+  const meta = categoryMeta[categoryKey][currentLang];
+  document.getElementById("category-page-title").textContent = meta.title;
+  document.getElementById("category-page-desc").textContent = meta.desc;
 
-// 5. FUNGSI JENDELA BACA (MODAL READER)
-function openReader(id) {
-  const item = contentDatabase[id];
-  if (!item) return;
+  const container = document.getElementById("category-article-list");
+  container.innerHTML = "";
 
-  activeModalId = id;
-  const localized = item[currentLang];
+  const filtered = articlesDatabase.filter((item) => item.category === categoryKey);
 
-  document.getElementById("modal-category").textContent = localized.badge;
-  document.getElementById("modal-title").textContent = localized.title;
-  document.getElementById("modal-meta").textContent = localized.meta;
-
-  const bodyEl = document.getElementById("modal-body");
-  bodyEl.innerHTML = localized.paragraphs.map((p) => `<p>${p}</p>`).join("");
-
-  document.getElementById("reader-modal").classList.add("open");
-  document.body.style.overflow = "hidden";
-}
-
-function closeReader() {
-  activeModalId = null;
-  document.getElementById("reader-modal").classList.remove("open");
-  document.body.style.overflow = "";
-}
-
-function closeReaderOnBackdrop(event) {
-  if (event.target.id === "reader-modal") {
-    closeReader();
+  if (filtered.length === 0) {
+    container.innerHTML = `<p style="color: var(--text-muted);">${
+      currentLang === "id" ? "Belum ada tulisan pada kategori ini." : "No essays published in this category yet."
+    }</p>`;
+    return;
   }
+
+  filtered.forEach((article) => {
+    container.appendChild(createArticleCard(article));
+  });
 }
 
-// 6. FUNGSI PENGUBAH BAHASA (ID / EN)
+// 7. MEMBUAT KARTU ARTIKEL
+function createArticleCard(article) {
+  const localized = currentLang === "id" ? article.idContent : article.enContent;
+  const readLabel = translations[currentLang].read_article;
+
+  const card = document.createElement("article");
+  card.className = "article-card";
+  card.onclick = () => openArticlePage(article.id);
+
+  card.innerHTML = `
+    <div class="article-card-top">
+      <span class="article-tag">${localized.badge}</span>
+      <span class="article-meta">${localized.meta}</span>
+    </div>
+    <h3>${localized.title}</h3>
+    <p>${localized.paragraphs[0]}</p>
+    <span class="read-more-label">${readLabel}</span>
+  `;
+
+  return card;
+}
+
+// 8. MEMBUKA HALAMAN BACA ARTIKEL PENUH
+function openArticlePage(articleId) {
+  const article = articlesDatabase.find((item) => item.id === articleId);
+  if (!article) return;
+
+  if (currentPage !== "artikel") {
+    previousPageBeforeArticle = currentPage;
+  }
+  currentPage = "artikel";
+  activeArticleId = articleId;
+
+  const localized = currentLang === "id" ? article.idContent : article.enContent;
+
+  document.getElementById("reader-badge").textContent = localized.badge;
+  document.getElementById("reader-meta").textContent = localized.meta;
+  document.getElementById("reader-title").textContent = localized.title;
+  document.getElementById("reader-body").innerHTML = localized.paragraphs
+    .map((paragraph) => `<p>${paragraph}</p>`)
+    .join("");
+
+  document.querySelectorAll(".page-view").forEach((section) => {
+    section.classList.remove("active");
+  });
+  document.getElementById("page-artikel").classList.add("active");
+
+  history.pushState(null, "", `#artikel/${articleId}`);
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function goBackFromArticle() {
+  activeArticleId = null;
+  navigateTo(previousPageBeforeArticle || "beranda");
+}
+
+// 9. TOGGLE MENU MOBILE & SAKELAR BAHASA
+function toggleMobileMenu() {
+  document.getElementById("nav-links").classList.toggle("open");
+}
+
 function setLanguage(lang) {
   currentLang = lang;
   localStorage.setItem("preferredLang", lang);
   document.documentElement.lang = lang;
 
-  document.querySelectorAll("[data-i18n]").forEach((element) => {
-    const key = element.getAttribute("data-i18n");
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
     if (translations[lang] && translations[lang][key]) {
-      element.textContent = translations[lang][key];
+      el.textContent = translations[lang][key];
     }
   });
 
   document.getElementById("btn-id").classList.toggle("active", lang === "id");
   document.getElementById("btn-en").classList.toggle("active", lang === "en");
 
-  renderArticles();
-
-  // Jika jendela baca sedang terbuka, ikut terjemahkan isinya
-  if (activeModalId) {
-    openReader(activeModalId);
+  // Render ulang halaman yang sedang aktif dalam bahasa baru
+  if (currentPage === "beranda") {
+    renderHomeArticles();
+  } else if (["bisnis", "sustainability", "supply-chain", "lain-lain"].includes(currentPage)) {
+    renderCategoryPage(currentPage);
+  } else if (currentPage === "artikel" && activeArticleId) {
+    openArticlePage(activeArticleId);
   }
 }
 
+// 10. INISIALISASI & DUKUNGAN TOMBOL BACK BROWSER
+function handleInitialRoute() {
+  const hash = window.location.hash.replace("#", "");
+  if (hash.startsWith("artikel/")) {
+    const artId = hash.replace("artikel/", "");
+    openArticlePage(artId);
+  } else if (["bisnis", "sustainability", "supply-chain", "lain-lain", "profil"].includes(hash)) {
+    navigateTo(hash);
+  } else {
+    navigateTo("beranda");
+  }
+}
+
+window.addEventListener("popstate", handleInitialRoute);
+
 document.addEventListener("DOMContentLoaded", () => {
   setLanguage(currentLang);
+  handleInitialRoute();
 });

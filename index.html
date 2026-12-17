@@ -1,40 +1,45 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta name="google-site-verification" content="CnlKZ3MiI5uZt1XlThKK46xfLsKgWVBpLSjsJIkePII" />
+  <meta name="google-site-verification" content="CnLKZ3MiISuZt1XlThKK46xfLsKgWvBpLSjsJIkePII" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ahmad Sabiq Mubarok — Supply Chain & Sustainable Agribusiness</title>
+  <title>Ahmad Sabiq Mubarok — Jurnal Pemikiran Bisnis, Sustainability & Supply Chain</title>
   <meta
     name="description"
-    content="Portofolio profesional dan ruang tulisan Ahmad Sabiq Mubarok. Berfokus pada Supply Chain Management, agribisnis berkelanjutan, korporatisasi petani, dan ekonomi sirkular."
+    content="Ruang tulisan dan analisis Ahmad Sabiq Mubarok seputar bisnis, sustainability, supply chain management, dan gagasan lintas disiplin."
   />
   <meta name="author" content="Ahmad Sabiq Mubarok" />
 
   <!-- Pratinjau saat link dibagikan di LinkedIn & WhatsApp -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://ahmadsabiqm.github.io/" />
-<meta property="og:title" content="Ahmad Sabiq Mubarok — Supply Chain & Sustainable Agribusiness" />
-<meta
-  property="og:description"
-  content="Peneliti dan praktisi rantai nilai agribisnis dengan fokus pada model bisnis inklusif, korporatisasi petani, dan optimalisasi distribusi pangan B2B."
-/>
-<meta
-  property="og:image"
-  content="https://ahmadsabiqm.github.io/assets/foto-profil.jpg"
-/>
+  <meta property="og:title" content="Ahmad Sabiq Mubarok — Jurnal Pemikiran & Tulisan" />
+  <meta
+    property="og:description"
+    content="Catatan pemikiran, analisis, dan esai seputar bisnis, sustainability, supply chain, dan berbagai gagasan lainnya."
+  />
+  <meta
+    property="og:image"
+    content="https://ahmadsabiqm.github.io/assets/foto-profil.jpg"
+  />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Navigasi Atas -->
+  <!-- Navigasi Utama -->
   <header class="navbar">
     <div class="nav-container">
-      <a href="#" class="logo">Ahmad Sabiq Mubarok</a>
-      <nav class="nav-links">
-        <a href="#tentang" data-i18n="nav_about">Tentang</a>
-        <a href="#studi-kasus" data-i18n="nav_cases">Studi Kasus</a>
-        <a href="#tulisan" data-i18n="nav_writing">Tulisan</a>
-        <a href="#kontak" class="btn-nav" data-i18n="nav_contact">Kontak</a>
+      <a href="#beranda" class="logo" onclick="navigateTo('beranda'); return false;">Ahmad Sabiq Mubarok</a>
+
+      <button class="mobile-menu-btn" aria-label="Buka Menu" onclick="toggleMobileMenu()">☰</button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#beranda" class="nav-item active" data-page="beranda" data-i18n="nav_home" onclick="navigateTo('beranda'); return false;">Beranda</a>
+        <a href="#bisnis" class="nav-item" data-page="bisnis" data-i18n="nav_business" onclick="navigateTo('bisnis'); return false;">Bisnis</a>
+        <a href="#sustainability" class="nav-item" data-page="sustainability" data-i18n="nav_sustainability" onclick="navigateTo('sustainability'); return false;">Sustainability</a>
+        <a href="#supply-chain" class="nav-item" data-page="supply-chain" data-i18n="nav_supply_chain" onclick="navigateTo('supply-chain'); return false;">Supply Chain</a>
+        <a href="#lain-lain" class="nav-item" data-page="lain-lain" data-i18n="nav_others" onclick="navigateTo('lain-lain'); return false;">Lain-lain</a>
+        <a href="#profil" class="nav-item nav-profile-pill" data-page="profil" data-i18n="nav_profile" onclick="navigateTo('profil'); return false;">Profil</a>
 
         <!-- Sakelar Bahasa ID / EN -->
         <div class="lang-switch" role="group" aria-label="Language Switcher">
@@ -46,164 +51,145 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <span class="badge" data-i18n="hero_badge">Supply Chain Management & Sustainable Agribusiness</span>
-        <h1 data-i18n="hero_title">Membangun Rantai Pasok Pertanian yang Inklusif, Efisien, dan Berkelanjutan.</h1>
-        <p class="hero-desc" data-i18n="hero_desc">
-          Peneliti dan praktisi rantai nilai agribisnis dengan fokus pada model bisnis inklusif,
-          korporatisasi petani, ekonomi sirkular, dan optimalisasi distribusi pangan B2B.
-        </p>
-        <div class="hero-actions">
-          <a href="#studi-kasus" class="btn-primary" data-i18n="hero_btn_cases">Lihat Studi Kasus</a>
-          <a href="https://www.linkedin.com/in/ahmadsabiqmubarok" target="_blank" rel="noopener" class="btn-secondary" data-i18n="hero_btn_linkedin">
-            Profil LinkedIn ↗
-          </a>
-        </div>
-      </div>
+  <!-- Kontainer Utama Halaman (Berpindah Halaman Penuh per Menu) -->
+  <main class="main-wrapper">
 
-      <div class="hero-image-wrapper">
-        <img src="assets/foto-profil.jpg" alt="Foto Profil Ahmad Sabiq Mubarok" class="hero-photo" />
-      </div>
-    </div>
-  </section>
-
-  <!-- Bagian Tentang & Pilar Keahlian -->
-  <section id="tentang" class="section bg-light">
-    <div class="container">
-      <div class="about-header">
-        <span class="section-label" data-i18n="about_label">Tentang Saya</span>
-        <h2 class="section-title" data-i18n="about_title">Menjembatani Riset Rantai Nilai dan Praktik Agribisnis di Lapangan.</h2>
-        <p class="about-bio" data-i18n="about_bio">
-          Saya mendalami bagaimana rantai pasok pangan dan pertanian dapat dirancang lebih adil, tangguh, dan minim susut. Melalui kombinasi riset empiris, analisis kelembagaan petani, dan perancangan distribusi B2B, website ini menjadi ruang untuk mendokumentasikan studi kasus sekaligus berbagi catatan pemikiran seputar dinamika rantai pasok dan agribisnis berkelanjutan.
-        </p>
-      </div>
-
-      <div class="grid-3">
-        <div class="pillar-card">
-          <div class="pillar-number">01</div>
-          <h3 data-i18n="pillar1_title">Supply Chain & B2B Distribution</h3>
-          <p data-i18n="pillar1_desc">
-            Analisis efisiensi logistik hulu-hilir, agregasi pasokan komoditas pangan, serta pengurangan susut pascapanen (food loss) melalui integrasi pasar B2B.
+    <!-- 1. HALAMAN BERANDA (HOME) -->
+    <section id="page-beranda" class="page-view active">
+      <div class="container">
+        <div class="editorial-hero">
+          <span class="badge" data-i18n="home_badge">Ruang Tulisan & Gagasan</span>
+          <h1 data-i18n="home_title">Catatan Pemikiran Seputar Bisnis, Sustainability, dan Supply Chain.</h1>
+          <p class="hero-subtitle" data-i18n="home_desc">
+            Selamat datang di arsip tulisan pribadi Ahmad Sabiq Mubarok—tempat mendokumentasikan analisis model bisnis, tata kelola rantai pasok, ekonomi berkelanjutan, serta refleksi lintas disiplin.
           </p>
         </div>
 
-        <div class="pillar-card">
-          <div class="pillar-number">02</div>
-          <h3 data-i18n="pillar2_title">Inclusive Business & Farmer Corporatization</h3>
-          <p data-i18n="pillar2_desc">
-            Penguatan kelembagaan koperasi dan korporatisasi petani untuk meningkatkan daya tawar, standar kualitas, dan kepastian serapan pasar modern.
-          </p>
-        </div>
-
-        <div class="pillar-card">
-          <div class="pillar-number">03</div>
-          <h3 data-i18n="pillar3_title">Sustainable & Circular Agribusiness</h3>
-          <p data-i18n="pillar3_desc">
-            Penerapan prinsip ekonomi sirkular, pertanian regeneratif, dan tata kelola rantai nilai yang selaras dengan keberlanjutan lingkungan.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Bagian Studi Kasus & Riset -->
-  <section id="studi-kasus" class="section">
-    <div class="container">
-      <div class="section-header-row">
-        <div>
-          <span class="section-label" data-i18n="cases_label">Portofolio & Riset</span>
-          <h2 class="section-title" data-i18n="cases_title">Studi Kasus Terpilih</h2>
-        </div>
-      </div>
-
-      <div class="grid-2">
-        <article class="project-card" onclick="openReader('case1')">
-          <div class="project-tag" data-i18n="case1_tag">Riset Tesis & Value Chain</div>
-          <h3 data-i18n="case1_title">Model Bisnis Inklusif & Korporatisasi Petani: Koperasi Citra Kinaraya & PT TMT</h3>
-          <p data-i18n="case1_summary">
-            Analisis struktur kelembagaan hibrida antara koperasi dan perseroan terbatas dalam mengintegrasikan petani padi ke rantai pasok PT Food Station Tjipinang Jaya.
-          </p>
-          <div class="card-footer-link">
-            <span class="project-meta">Agribusiness Value Chain • Link Methodology</span>
-            <span class="read-more" data-i18n="read_case">Baca Ringkasan →</span>
+        <!-- Navigasi Cepat Sub-Tema -->
+        <div class="topic-cards-grid">
+          <div class="topic-card" onclick="navigateTo('bisnis')">
+            <span class="topic-num">01</span>
+            <h3 data-i18n="nav_business">Bisnis</h3>
+            <p data-i18n="topic_business_desc">Strategi pengembangan usaha, model bisnis inklusif, kelembagaan, dan penciptaan nilai komersial.</p>
+            <span class="topic-link" data-i18n="explore_topic">Buka Kategori →</span>
           </div>
-        </article>
-
-        <article class="project-card" onclick="openReader('case2')">
-          <div class="project-tag" data-i18n="case2_tag">B2B Supply Chain Design</div>
-          <h3 data-i18n="case2_title">Model Agregasi & Distribusi Surplus Hortikultura Koridor Magelang–Jawa Tengah</h3>
-          <p data-i18n="case2_summary">
-            Perancangan skema penyerapan surplus komoditas cabai, tomat, dan kentang dari tingkat pengepul ke pasar B2B regional guna menekan susut panen dan fluktuasi harga.
-          </p>
-          <div class="card-footer-link">
-            <span class="project-meta">B2B Logistics • Food Loss Reduction</span>
-            <span class="read-more" data-i18n="read_case">Baca Ringkasan →</span>
+          <div class="topic-card" onclick="navigateTo('sustainability')">
+            <span class="topic-num">02</span>
+            <h3 data-i18n="nav_sustainability">Sustainability</h3>
+            <p data-i18n="topic_sust_desc">Ekonomi sirkular, agribisnis berkelanjutan, transisi hijau, dan tata kelola dampak lingkungan.</p>
+            <span class="topic-link" data-i18n="explore_topic">Buka Kategori →</span>
           </div>
+          <div class="topic-card" onclick="navigateTo('supply-chain')">
+            <span class="topic-num">03</span>
+            <h3 data-i18n="nav_supply_chain">Supply Chain</h3>
+            <p data-i18n="topic_sc_desc">Efisiensi rantai nilai hulu-hilir, distribusi B2B, logistik pangan, dan pengurangan susut pascapanen.</p>
+            <span class="topic-link" data-i18n="explore_topic">Buka Kategori →</span>
+          </div>
+          <div class="topic-card" onclick="navigateTo('lain-lain')">
+            <span class="topic-num">04</span>
+            <h3 data-i18n="nav_others">Lain-lain</h3>
+            <p data-i18n="topic_others_desc">Esai bebas, ulasan buku, catatan kebijakan publik, dan refleksi pengembangan diri.</p>
+            <span class="topic-link" data-i18n="explore_topic">Buka Kategori →</span>
+          </div>
+        </div>
+
+        <!-- Daftar Tulisan Terbaru Lintas Tema -->
+        <div class="section-divider-header">
+          <h2 data-i18n="latest_writing">Tulisan Terbaru</h2>
+          <span class="article-counter" id="home-article-count"></span>
+        </div>
+        <div id="home-article-list" class="article-feed"></div>
+      </div>
+    </section>
+
+    <!-- 2. HALAMAN KATEGORI (BISNIS / SUSTAINABILITY / SUPPLY CHAIN / LAIN-LAIN) -->
+    <section id="page-kategori" class="page-view">
+      <div class="container">
+        <div class="category-header">
+          <span class="badge" data-i18n="category_label">Kategori Tulisan</span>
+          <h1 id="category-page-title">Bisnis</h1>
+          <p id="category-page-desc" class="hero-subtitle"></p>
+        </div>
+        <div id="category-article-list" class="article-feed"></div>
+      </div>
+    </section>
+
+    <!-- 3. HALAMAN BACA ARTIKEL PENUH (ARTICLE READER VIEW) -->
+    <section id="page-artikel" class="page-view">
+      <div class="container reader-container">
+        <button class="back-btn" onclick="goBackFromArticle()" data-i18n="back_btn">← Kembali</button>
+        <article class="full-article">
+          <div class="article-header-meta">
+            <span class="badge" id="reader-badge">Kategori</span>
+            <span class="reader-date" id="reader-meta">Tanggal</span>
+          </div>
+          <h1 id="reader-title">Judul Tulisan</h1>
+          <div class="reader-author-bar">
+            <img src="assets/foto-profil.jpg" alt="Ahmad Sabiq Mubarok" class="mini-avatar" />
+            <div>
+              <strong>Ahmad Sabiq Mubarok</strong>
+              <span data-i18n="author_role_short">Penulis & Analis Rantai Nilai</span>
+            </div>
+          </div>
+          <div id="reader-body" class="reader-content"></div>
         </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Bagian Ruang Tulisan / Esai -->
-  <section id="tulisan" class="section bg-light">
-    <div class="container">
-      <div class="section-header-row">
-        <div>
-          <span class="section-label" data-i18n="writing_label">Pemikiran & Esai</span>
-          <h2 class="section-title" data-i18n="writing_title">Tulisan Terbaru</h2>
-        </div>
-        <!-- Filter Kategori -->
-        <div class="filter-group">
-          <button class="filter-btn active" onclick="filterArticles('all', this)" data-i18n="filter_all">Semua</button>
-          <button class="filter-btn" onclick="filterArticles('supply-chain', this)">Supply Chain</button>
-          <button class="filter-btn" onclick="filterArticles('agribusiness', this)">Agribusiness</button>
+    <!-- 4. HALAMAN PROFIL DIRI (PROFILE) -->
+    <section id="page-profil" class="page-view">
+      <div class="container">
+        <div class="profile-grid">
+          <div class="profile-photo-col">
+            <img src="assets/foto-profil.jpg" alt="Foto Profil Ahmad Sabiq Mubarok" class="profile-portrait" />
+          </div>
+          <div class="profile-info-col">
+            <span class="badge" data-i18n="nav_profile">Profil</span>
+            <h1>Ahmad Sabiq Mubarok</h1>
+            <p class="profile-headline" data-i18n="profile_headline">
+              Business Development, Supply Chain Management & Sustainable Agribusiness
+            </p>
+            <p class="profile-bio" data-i18n="profile_bio_1">
+              Lulusan Magister (S2) Manajemen dan Bisnis dengan ketertarikan mendalam pada perancangan model bisnis inklusif, tata kelola rantai pasok pangan, ekonomi sirkular, dan strategi pengembangan usaha.
+            </p>
+            <p class="profile-bio" data-i18n="profile_bio_2">
+              Melalui riset lapangan pada kelembagaan koperasi petani, korporatisasi agribisnis, serta pemetaan distribusi komoditas B2B, saya percaya bahwa efisiensi komersial dan keberlanjutan lingkungan dapat berjalan beriringan apabila dirancang dengan struktur rantai nilai yang tepat.
+            </p>
+
+            <div class="profile-focus-box">
+              <h3 data-i18n="profile_focus_title">Fokus Kajian & Tulisan</h3>
+              <ul>
+                <li data-i18n="focus_1"><strong>Bisnis:</strong> Pengembangan bisnis (Business Development), strategi kemitraan B2B, dan model bisnis inklusif.</li>
+                <li data-i18n="focus_2"><strong>Sustainability:</strong> Ekonomi sirkular, adopsi praktik ramah lingkungan, dan tata kelola agribisnis berkelanjutan.</li>
+                <li data-i18n="focus_3"><strong>Supply Chain:</strong> Optimalisasi rantai pasok hulu-hilir, kelembagaan petani, dan pengurangan food loss.</li>
+              </ul>
+            </div>
+
+            <div class="profile-actions">
+              <a href="https://www.linkedin.com/in/ahmadsabiqmubarok" target="_blank" rel="noopener" class="btn-primary" data-i18n="btn_linkedin">Terhubung di LinkedIn ↗</a>
+              <a href="mailto:ahmadsabiqm@gmail.com" class="btn-secondary" data-i18n="btn_email">Kirim Email</a>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div id="article-list" class="article-list">
-        <!-- Daftar artikel akan dirender otomatis oleh script.js -->
-      </div>
-    </div>
-  </section>
+  </main>
 
-  <!-- Footer / Kontak -->
-  <footer id="kontak" class="footer">
-    <div class="container footer-content">
+  <!-- Footer Minimalis -->
+  <footer class="site-footer">
+    <div class="container footer-flex">
       <div>
-        <h3 data-i18n="footer_title">Mari Terhubung & Berdiskusi</h3>
-        <p data-i18n="footer_desc">
-          Terbuka untuk diskusi seputar Supply Chain Management, riset rantai nilai pertanian, kolaborasi proyek, maupun pertukaran gagasan.
-        </p>
+        <strong>Ahmad Sabiq Mubarok</strong>
+        <p data-i18n="footer_tagline">Catatan Pemikiran Seputar Bisnis, Sustainability, Supply Chain & Gagasan Lainnya.</p>
       </div>
-      <div class="footer-actions">
-        <a href="https://www.linkedin.com/in/ahmadsabiqmubarok" target="_blank" rel="noopener" class="btn-primary">
-          LinkedIn ↗
-        </a>
-        <a href="https://github.com" target="_blank" rel="noopener" class="btn-secondary">
-          GitHub ↗
-        </a>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/ahmadsabiqmubarok" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/ahmadsabiqm" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:ahmadsabiqm@gmail.com">Email</a>
       </div>
-    </div>
-    <div class="container copyright">
-      <p>© 2026 Ahmad Sabiq Mubarok. <span data-i18n="footer_note">Dibangun secara mandiri dengan HTML, CSS & JavaScript.</span></p>
     </div>
   </footer>
-
-  <!-- Jendela Baca Artikel / Studi Kasus (Modal Reader) -->
-  <div id="reader-modal" class="modal-overlay" onclick="closeReaderOnBackdrop(event)">
-    <div class="modal-box">
-      <div class="modal-top-bar">
-        <span id="modal-category" class="badge">Kategori</span>
-        <button class="modal-close" onclick="closeReader()" aria-label="Tutup">✕</button>
-      </div>
-      <h2 id="modal-title" class="modal-title">Judul Tulisan</h2>
-      <div id="modal-meta" class="modal-meta">Tanggal • Waktu Baca</div>
-      <div id="modal-body" class="modal-body"></div>
-    </div>
-  </div>
 
   <script src="script.js"></script>
 </body>
